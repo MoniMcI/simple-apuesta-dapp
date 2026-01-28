@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Apuesta Simple</title>
+</head>
+<body>
+
+  <h2>Apuesta Simple</h2>
+
+  <!-- Conexión -->
+  <button id="connect">Conectar MetaMask</button>
+  <p><strong>Cuenta:</strong> <span id="account">-</span></p>
+  <p><strong>Red:</strong> <span id="network">-</span></p>
+  <p><strong>Balance:</strong> <span id="balance">-</span> ETH</p>
+  <p id="testnet-info" style="color: orange; font-size: 0.9em; display: none;">
+    <strong>⚠️ Red de Prueba:</strong> Necesitas ETH de prueba. 
+    <a href="https://faucet.quicknode.com/ethereum/sepolia" target="_blank">Obtener ETH de prueba (Sepolia)</a> o 
+  </p>
+
+  <hr>
+
+  <!-- Entrar al juego -->
+  <input id="eth" type="text" placeholder="ETH a apostar (ej: 0.1)" />
+  <button id="entrar">Entrar</button>
+
+  <br><br>
+
+  <!-- Cancelar -->
+  <button id="cancelar">Cancelar por timeout</button>
+
+  <hr>
+
+  <!-- Estado del contrato -->
+  <p>Jugador 1: <span id="j1">-</span></p>
+  <p>Jugador 2: <span id="j2">-</span></p>
+  <!--<p>Apuesta (wei): <span id="apuesta">0</span></p>-->
+  <p>Apuesta (ETH): <span id="apuesta">0</span></p>
+
+
+  <hr>
+  <p><strong>Estado del juego:</strong> <span id="estado">-</span></p>  
+  <button id="resetear" disabled>Resetear juego</button>
+
+
+  <!-- ethers.js -->
+  <script src="./ethers.min.js"></script>
+
+  <!-- tu lógica -->
+  <script src="app.js"></script>
+
+</body>
+</html>
